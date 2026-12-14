@@ -39,27 +39,35 @@ export default function SignInPage({onSignIn}){
 
                     <form onSubmit={handleSubmit} className={styles.form}>
                         <div className={styles.inputGroup}>
-                            <label className={styles.label}>Email Address</label>
-                            <input
-                                type="email"
-                                required
-                                value={email}
-                                onChange={(e) => setEmail(e.target.value)}
-                                placeholder="name@example.com"
-                                className={styles.input}
-                            />
+                            <label 
+                                className={styles.label}>
+                                Email Address
+                                <input
+                                    type="email"
+                                    required
+                                    value={email}
+                                    onChange={(e) => setEmail(e.target.value)}
+                                    placeholder="name@example.com"
+                                    className={styles.input}
+                                />
+                            </label>
+                            
                         </div>
 
                         <div className={styles.inputGroup}>
-                            <label className={styles.label}>Password</label>
-                            <input
-                                type="password"
-                                required
-                                value={password}
-                                onChange={(e) => setPassword(e.target.value)}
-                                placeholder="••••••••"
-                                className={styles.input}
-                            />
+                            <label 
+                                className={styles.label}>
+                                Password
+                                <input
+                                    type="password"
+                                    required
+                                    value={password}
+                                    onChange={(e) => setPassword(e.target.value)}
+                                    placeholder="••••••••"
+                                    className={styles.input}
+                                />
+                                </label>
+                            
                         </div>
 
                         <button type="submit" className={styles.submitButton}>

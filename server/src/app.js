@@ -2,11 +2,13 @@
 import express from "express";
 import cors from "cors";
 import bodyParser from "body-parser";
+import healthRouter from './modules/health/index.js'; 
 
 
 // Import module routers 
+import dotenv from 'dotenv'; 
 
-require("dotenv").config();
+dotenv.config();
 
 const app = express(); 
 
@@ -14,6 +16,7 @@ const app = express();
 app.use(cors());
 app.use(bodyParser.json()); 
 
+app.use('/api/health', healthRouter); 
 
 app.get('/', (req, res) => {
     res.json({message: 'CineTrack API is running!'});
