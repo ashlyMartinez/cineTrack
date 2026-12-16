@@ -13,7 +13,7 @@ export default function MoviePage(){
     // Thats why we add logic in the useEffect to fetch the data from the backend if movie is null
 
     const [movie, setMovie] = useState(location.state?.movie || null);
-
+   
     // < -- Add useEffect here: get movie from backend in case movie info is lost (page refreshed) -->
 
     
@@ -22,9 +22,7 @@ export default function MoviePage(){
     const [hoverRating, setHoverRating] = useState(0);
     const [isSaved, setIsSaved] = useState(false);
 
-    // TMDB Image Base URLs
-    const backdropUrl = `https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/4868f620-8ff9-4e32-a19d-4ca0b71f46bc/compose?format=webp&width=2560`
-    const posterUrl = `https://m.media-amazon.com/images/M/MV5BNmYxOTAzZWYtOGI3Yi00ODc3LTk5ZjYtZTY0MzVkZTg3YmRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg`
+  
 
     return (
         
