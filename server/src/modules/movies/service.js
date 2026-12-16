@@ -56,7 +56,7 @@ export const MovieService = {
                 genres: (rawMovie.genres ?? []).map((g)=>g.name), 
                 overview: rawMovie.overview, 
                 posterPath: rawMovie.poster_path, 
-                backdropPath: rawMovie.backdropPath,
+                backdropPath: rawMovie.backdrop_path,
                 rating: rawMovie.vote_average, 
             }
         }
